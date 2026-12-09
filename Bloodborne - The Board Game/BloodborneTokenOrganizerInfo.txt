@@ -1,0 +1,48 @@
+This zip contains the STL files to 3D print token organizers for Bloodborne the Boardgame by CMON.
+You place these in the form of a cross on top of the mini box and the tiles will perfectly fit in the corners left by them. This is to keep everything from moving during transport. They also allow you to place the tokens around the board for ease of use by all players.
+
+==========Usage Notes:
+Add tokens: drop in the appropriate slot.
+Remove tokens: place your index finger below the token and gently press upward. Using your thumb, slide the toen upward and out of the slot.
+
+==========Files & Descriptions: Note that the North leg of the cross can be printed in Config B (to house all tokens) or in Config A (consisting of 2 pieces to house the consumables chest minis from the blood moon box but fewer tokens). FYI, I place the lamp and Survivor/Activation minis under the tarot cards in the bottom tray, to have those readily available when playing games without other items from the Blood Moon box. These organizers are all 12mm high when placed flat to match the thickness of 5 tile stacks.
+
+BB-TokenTrayS1 <- Holds x12 20mm Round & x8 20mm square (34mm x 111mm)
+BB-TokenTrayS2 <- Holds x4 20mm Round & x8 20mm square (34mm x 72mm)
+BB-TokenTrayEandW <- Holds x20 20mm Round & x4 25mm Round (34mm x 138mm) (print twice)
+BB-HuntToken <- 20mm Token replacement (20mm x2mm round to fit in organizer)
+
+OPTION A for the North Space
+BB-TokenTrayN-A1 <- Holds x4 20mm Tokens (34mm x 34mm)
+BB-TokenTrayN-A2 <- Holds x8 Consumables Chest Minis from Blood Moon Box (34mm x 94mm)
+  (This file has built in supports, the other files did not require support for my printer)
+
+OPTION B for the North Space
+BB-TokenTrayN-B <- Holds x20 20mm Round (34mm x 111mm)
+
+==========Core Game Tokens:
+14.2mm Round x1 = Hunt Track Marker
+20mm Round x65 = 2x Broken Lamp, 8x Consumable, 15x Insight, 5x Survivor, 5x Corpse, 40x HP
+20mm Square x14 = 4x Frenzy, 4x Poison, 6x Fog
+25mm Round x12 = 12x Blood Echo
+30mm Round x7 = 7x NPC
+
+==========Storage Recommendations:
+E and W: (2 of the same) Most used tokens on both sides of the table. 4x Blood Echo, 4x Insight, 16x HP
+S2: Status tokens. 4x Frenzy, 4x Poison, 4x Blood Echo
+
+OPTION A: Using KS minis for Consumables, Lamps and Survivors.
+S1: 6x Fog, 5x Corpse, 8x HP
+N-A1: 3x Insight (with printed Hunt Track token)
+N-A2: 8x Chest Minis
+Bottom Tray: 2x Broken Lamp, 8x Consumable, 5x Survivor (All Replaced by minis)
+             4x Insight, (Extras)
+
+OPTION B: NO KS minis in Core Box (don't own or prefer they remain in Blood Moon box)
+S1: 6x Fog (with printed Hunt Track token), 2x Broken Lamp,  5x Corpse, 5x Survivor,
+N-B: 4x Insight, 8x HP, 8x Consumables
+Bottom Tray: Original Hunt Track token (Replaced or not)
+
+Enjoy!
+Kevin Clark
+DrWorm331 on BGG
